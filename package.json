@@ -1,0 +1,38 @@
+{
+  "name": "suma-mcp-proxy",
+  "version": "1.3.4",
+  "description": "SUMA MCP Local Proxy \u2014 stable stdio bridge to stateless REST API",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "suma-mcp-proxy": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "suma",
+    "mcp",
+    "memory",
+    "ai",
+    "knowledge-graph",
+    "claude",
+    "cursor",
+    "llm"
+  ],
+  "author": "Suman Addanke <suman@quadframe.work>",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/quadframe/suma-mcp"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
